@@ -15,3 +15,4 @@
 - 2026-12-23: aaj ye seekha: Django ORM select_relate
 - 2026-12-23: aaj ye seekha: Django ORM select_related
 - 2026-12-26: aaj ye seekha: Django ORM select_related
+- 2026-12-26: aaj ye seekha: Django ORM select_related

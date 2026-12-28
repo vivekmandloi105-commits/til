@@ -27,3 +27,4 @@
 - 2026-12-28: aaj ye seekha: Django ORM select_relate98653d
 - 2026-12-28: aaj ye seekha: Django ORM select_852related
 - 2026-12-28: aaj ye seekha: Django ORM se741lect_related
+- 2026-12-28: aaj ye seekha: Django ORM select8_related

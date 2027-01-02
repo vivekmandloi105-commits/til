@@ -33,3 +33,4 @@
 - 2027-01-01: aaj ye seekha: Django ORM select_oiuyghjmrelated
 - 2027-01-01: aaj ye seekha: Django ORM select_reloijuhygtfrdfgated
 - 2027-01-01: aaj ye seekha: Django ORM selesdfghjkct_related
+- 2027-01-02: aaj ye seekha: Django ORM selec2222t_related
